@@ -1,57 +1,91 @@
 # Akshay Sanjay Babar
 
-### Python &amp; Django Developer | Full Stack · Generative AI · Data Analytics
+### Python & Django Developer | Full Stack Development | Generative AI | Data Analytics
 
-B.Sc. Computer Science graduate (2026) based in Pune, Maharashtra, India, looking for entry-level opportunities.
+B.Sc. Computer Science graduate (2026) based in Pune, Maharashtra, India, seeking entry-level software development opportunities.
 
 ## About Me
 
-I work with Python, Django and React.js to build web applications, with interests in Generative AI and data analytics. I am looking for a team where I can contribute, learn from code reviews and grow as a software engineer.
+I build web applications using Python, Django, Django REST Framework and React.js. I am interested in backend development, REST API design, Generative AI and data analytics. I enjoy solving problems, learning new technologies and writing maintainable code.
 
-**Open to:** Python Developer · Software Engineer · Django / Backend Developer · Full Stack Developer · Generative AI Developer · Data Analyst
+**Currently seeking:** Python Developer · Django Developer · Backend Developer · Software Engineer · Full Stack Developer
+
+Also interested in opportunities involving Generative AI and Data Analytics.
 
 ## Technical Skills
 
-**Programming**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-3776AB?style=flat-square) ![Java](https://img.shields.io/badge/Java-3776AB?style=flat-square)
+**Programming Languages**
 
-**Backend**<br>
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square) ![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-092E20?style=flat-square) ![REST APIs](https://img.shields.io/badge/REST_APIs-092E20?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-**Frontend**<br>
-![React.js](https://img.shields.io/badge/React.js-1F6FEB?style=flat-square) ![HTML5](https://img.shields.io/badge/HTML5-1F6FEB?style=flat-square) ![CSS3](https://img.shields.io/badge/CSS3-1F6FEB?style=flat-square)
+**Backend Development**
 
-**Databases**<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square) ![MySQL](https://img.shields.io/badge/MySQL-4169E1?style=flat-square) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Django REST Framework](https://img.shields.io/badge/DRF-A30000?style=flat-square)
+![REST API](https://img.shields.io/badge/REST%20APIs-005571?style=flat-square)
 
-**Data Analytics**<br>
-![Pandas](https://img.shields.io/badge/Pandas-8A5A00?style=flat-square) ![NumPy](https://img.shields.io/badge/NumPy-8A5A00?style=flat-square) ![Matplotlib](https://img.shields.io/badge/Matplotlib-8A5A00?style=flat-square) ![Seaborn](https://img.shields.io/badge/Seaborn-8A5A00?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-8A5A00?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-8A5A00?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-8A5A00?style=flat-square)
+**Frontend Development**
 
-**AI**<br>
-![Generative AI](https://img.shields.io/badge/Generative_AI-6E40C9?style=flat-square) ![Machine Learning](https://img.shields.io/badge/Machine_Learning-6E40C9?style=flat-square)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Tools**<br>
-![Git](https://img.shields.io/badge/Git-444C56?style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-444C56?style=flat-square) ![VS Code](https://img.shields.io/badge/VS_Code-444C56?style=flat-square) ![Postman](https://img.shields.io/badge/Postman-444C56?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-444C56?style=flat-square)
+**Databases**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+
+**Data Analytics**
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+**AI & Machine Learning**
+
+![Generative AI](https://img.shields.io/badge/Generative%20AI-6E40C9?style=flat-square)
+![Machine Learning](https://img.shields.io/badge/Machine%20Learning-6E40C9?style=flat-square)
+
+**Developer Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ## Featured Project
 
-### ClientFlow CRM · *In progress*
+### ClientFlow CRM — In Progress
 
-A SaaS-style customer relationship management web application.
+A SaaS-style Customer Relationship Management application currently under development.
 
-- **Planned modules:** dashboard, customers, leads, deal pipeline, tasks and reports
-- **Planned access control:** Admin, Manager and Sales Representative roles
-- **Stack:** React.js, Tailwind CSS, Django, Django REST Framework, JWT, PostgreSQL
+**Planned functionality**
+- Customer and lead management
+- Sales pipeline and deal tracking
+- Task management and reporting
+- Role-based access for Admin, Manager and Sales Representative
 
-## GitHub Activity
+**Planned technology stack:** React.js, Tailwind CSS, Django, Django REST Framework, JWT Authentication and PostgreSQL.
 
-See my [repositories](https://github.com/babar-akshay?tab=repositories) and [contribution history](https://github.com/babar-akshay).
+## GitHub
+
+- [Explore my repositories](https://github.com/babar-akshay?tab=repositories)
+- [View my contribution activity](https://github.com/babar-akshay)
 
 ## Contact
 
-- **GitHub:** [babar-akshay](https://github.com/babar-akshay)
+- **Email:** akshaybabar7140@gmail.com
+- **GitHub:** [github.com/babar-akshay](https://github.com/babar-akshay)
 - **Location:** Pune, Maharashtra, India
 
 ---
 
-I am ready to start my software career and welcome conversations about entry-level roles.
+*Open to learning, collaborating and contributing to real-world software projects.*
