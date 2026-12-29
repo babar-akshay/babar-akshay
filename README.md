@@ -63,17 +63,35 @@ Also interested in opportunities involving Generative AI and Data Analytics.
 
 ## Featured Project
 
-### ClientFlow CRM — In Progress
+### Equipment Maintenance Scheduler
+A full-stack web application designed to manage equipment records, preventive maintenance schedules, service history and equipment status through a centralized platform.
+**Key functionality**
+- Equipment registration and record management
+- Preventive maintenance scheduling and reminders
+- Equipment service history and status tracking
+- Search, filtering and pagination
+- Dashboard and upcoming maintenance reports
+- REST API integration with data validation.
 
-A SaaS-style Customer Relationship Management application currently under development.
+**Planned technology stack:** Python, Django, Django REST Framework, PostgreSQL, HTML5, CSS3, React.js, JWT Authentication and Postman.
 
-**Planned functionality**
-- Customer and lead management
-- Sales pipeline and deal tracking
-- Task management and reporting
-- Role-based access for Admin, Manager and Sales Representative
+## GitHub
 
-**Planned technology stack:** React.js, Tailwind CSS, Django, Django REST Framework, JWT Authentication and PostgreSQL.
+- [Explore my repositories](https://github.com/babar-akshay?tab=repositories)
+- [View my contribution activity](https://github.com/babar-akshay)
+- 
+### Banking Transaction Management System
+A Django-based banking application designed to manage customer accounts and financial transactions, ensuring reliable account operations and consistent transaction records.
+**Key functionality**
+- - Customer account creation and management
+- Deposit and withdrawal operations
+- Secure fund transfers between accounts
+- Transaction history and reference tracking
+- Account balance and transaction validation
+- Atomic database transactions for reliable fund transfers
+- REST API endpoints for banking operations
+
+**Planned technology stack:** Technology stack: Python, Django, Django REST Framework,React.js,REST Api's,Authentications,postman and PostgreSQL.
 
 ## GitHub
 
